@@ -1,4 +1,4 @@
-Welcome to the Giant-Calculator- wiki!
+Welcome to the Giant-Calculator- wiki!  Link GitHub Readme: README.md
 
 Project description:
 > Application is going to be a really simple giant calculator that will:
